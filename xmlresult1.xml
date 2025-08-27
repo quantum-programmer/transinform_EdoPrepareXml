@@ -1,0 +1,51 @@
+﻿<pack EdoId="1" TypeX="0" DocId="628" DocNumber="130618-001-01000000000" ArchCustomInfo="" ArchName="130618-001-01000000000 archive " EdoTunesId="60" TableAddInfoBitMask="12" UpdStatus="1">
+  <creator Name="111, ИНН/КПП 4545454542/454554545" OrgBoxId="1e416f060fc840ff98d1e26dea509dc9@diadoc.ru" CagnBoxId="4cc0ba8c7f6a43d6aa677e68cd5a1135@diadoc.ru" />
+  <act Id="628" Date="13.06.2022" Number="130618-001-01000000000" OrderVMLines="" IsFormal="1" IsUploadAct="1" IsShortName="1">
+    <signers>
+      <signers JobTitle="Ответственный подписант" LastName="Сидоров" MiddleName="Иванович" FirstName="Петр" OrganizationName="Транс информ" INN="4545454542" SignerType="LegalEntity" Powers="ResponsibleForOperationAndSignerForInvoice" StatusX="SellerEmployee" PowersBase="Должностные обязанности" />
+    </signers>
+    <rlz Id="4726" Number="130618-001-01000000000" Date="13.06.2022" SumWNDS="60936.00" SumNDS="10156.00" SumWoNDS="50780.00" IsInvoice="1" IsUploadInvoice="1" IsTorg12="1" IsUploadTorg12="1" IsUPD="1" IsUploadUPD="1" IsShortName="1" WithTransferSign="1" IsProduct="0" ExistNDS="1">
+      <seller Name="111" INN="4545454542" KPP="111111111" BoxId="1e416f060fc840ff98d1e26dea509dc9@diadoc.ru" Type="LegalEntity" RegionCode="36" City="г. Воронеж" Street="ул. Фр. Энгельса" Building="д. 7А" Apartment="оф. 308" CountryCode="643" Address="г. Воронеж, ул. Фр. Энгельса, д. 7А, офис 308" IsVozm="0" KS="30101810100000000716" RS="40700000000000000000" BankName="БАНК ВТБ 24 (ЗАО)" BIK="044525716" UseLocalRequisites="0" LocalAddressType="0" />
+      <buyer Name="ООО ПсевдоНТС" INN="7731537410" KPP="997650001" BoxId="4cc0ba8c7f6a43d6aa677e68cd5a1135@diadoc.ru" Type="LegalEntity" ZipCode="121354" RegionCode="77" City="" Street="ул. Витебская" Building="д.9" CountryCode="643" Address="121354, г. Москва, ул. Витебская, д.9" UseLocalRequisites="1" LocalAddressType="1" />
+      <cargosender Name="ООО &quot;Газпромтранс&quot;" INN="7728262893" KPP="997650001" BoxId="1" UseLocalRequisites="1" LocalAddressType="0" Type="LegalEntity" ZipCode="117997" RegionCode="77" Street="ул. Наметкина" Building="д. 16" CountryCode="643" Address="117997, г. Москва, ул. Наметкина, д. 16" KS="30101810100000000716" RS="40712300000000000000" BankName="БАНК ВТБ 24 (ЗАО)" BIK="044525716" />
+      <cargoreceiver Name="ТОО &quot;МИК-KZ&quot;" INN="000000000000" BoxId="1" UseLocalRequisites="1" LocalAddressType="0" Type="ForeignEntity" CountryCode="398" Address="АКМОЛИНСКАЯ ОБЛАСТЬ, КОКШЕТАУ Г.А., Г.КОКШЕТАУ, УЛИЦА БАУЫРЖАНА МОМЫШУЛЫ, 48" ForeignId="0123" />
+      <signers>
+        <signers JobTitle="Ответственный подписант" LastName="Сидоров" MiddleName="Иванович" FirstName="Петр" OrganizationName="Транс информ" INN="4545454542" SignerType="LegalEntity" Powers="ResponsibleForOperationAndSignerForInvoice" StatusX="SellerEmployee" PowersBase="Должностные обязанности" />
+      </signers>
+      <addinfo>
+        <info KeyX="к Договору" ValueX=" №12345 от 01.06.2014 г. (Приложение №1 от 13.06.2018 г.)" DocType="10" />
+        <info KeyX="за период" ValueX="июнь, 2022 года" DocType="10" />
+        <info KeyX="ВидДокум" ValueX="ТОРГ-12" DocType="4" />
+      </addinfo>
+      <paydocs>
+        <pd Number="253" Date="17.10.2015" />
+        <pd Number="18" Date="22.05.2016" />
+        <pd Number="55" Date="13.06.2018" />
+      </paydocs>
+      <docshipments>
+        <dsh Name="Акт выполненных работ" Number="130618-001-01000000000" Date="13.06.2022" />
+      </docshipments>
+      <transferbases>
+        <trbase Name="Заявка" Number="17" Date="17.10.2022" />
+        <trbase Name="Заказ" Number="6" Date="01.01.2023" />
+      </transferbases>
+      <currency UNI_CODE="643" />
+      <items>
+        <item Name="Тест" Alt_Name="Тест" VendorCode="" NdsPersent="20" NdsContains="0" Price="10000.00" SumWNDS="12000.00" SumNDS="2000.00" SumWoNDS="10000.00" Quantity="1" RowNum="2888" UnitCode="796" UnitName="-" RType_WAY="5" ItemMark="3" TableAddInfo="0" Features="3" />
+        <item Name="Тест-2" Alt_Name="Тест-2" VendorCode="" NdsPersent="20" NdsContains="0" Price="20000.00" SumWNDS="48000.00" SumNDS="8000.00" SumWoNDS="40000.00" Quantity="2" RowNum="2889" UnitCode="796" UnitName="-" RType_WAY="5" ItemMark="3" TableAddInfo="0" Features="3" />
+        <item Name="Оказание услуг(выполнение работ) ППС" Alt_Name="Оказание услуг(выполнение работ) ППС" VendorCode="" NdsPersent="20" NdsContains="0" Price="130.00" SumWNDS="936.00" SumNDS="156.00" SumWoNDS="780.00" Quantity="6" RowNum="3060" UnitCode="796" UnitName="шт." RType_WAY="5" ItemMark="3" TableAddInfo="0" Features="0" />
+      </items>
+    </rlz>
+  </act>
+  <cact CactName="договор" CactDate="01.06.2014" CactNumber="12345" FillTransferBase="0" />
+  <files>
+    <file Id="1161" Name="130618-001-01000000000 test " Extension="udl" CustomInfo="RlzScan1161_RLZ_4726" IsUpload="1" OrderVMLines="" DocKindId="35" />
+    <file Id="1260" Name="130618-001-01000000000 Rad_Studio_XE2_Upd6_Help_Do" Extension="ini" CustomInfo="RlzScan1260_RLZ_4726" IsUpload="1" OrderVMLines="" DocKindId="13" />
+  </files>
+  <FrDocs>
+    <FrDocs CactFRDocId="364" Name="130618-001-01000000000 Акт ОХО " Extension="pdf" ActionType="1" DocID="628" FRType="1" FRDocId="637" CustomInfo="OA_ACT_628" EDODocType="0" FileType="0" IsUpload="1" OrderVMLines="" FileTypeTTS="0" />
+  </FrDocs>
+  <dbfiles>
+    <dbfiles ResultStr="exec dbo.GenOAXml 628, 5" Name="130618-001-01000000000 OAG " Extension="xml" CustomInfo="OA(xml)_ACT_628" FileType="0" IsUpload="1" />
+  </dbfiles>
+</pack>
